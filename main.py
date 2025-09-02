@@ -39,7 +39,7 @@ def main():
                 return
             for shot in shots:
                 if asteroid.is_collide(shot):
-                    asteroid.kill()
+                    asteroid.split()
                     shot.kill()
 
         dt = clock.tick(60) / 1000
